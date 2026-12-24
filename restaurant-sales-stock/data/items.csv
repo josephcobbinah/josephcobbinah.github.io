@@ -1,0 +1,9 @@
+item_id,item_name,category,unit_price,unit_cost
+1,Beef Burger,Mains,9.5,3.4
+2,Veggie Wrap,Mains,7.5,2.3
+3,Rice Bowl,Mains,8.0,2.5
+4,Fish Tacos,Mains,10.0,4.1
+5,Fries,Sides,3.5,0.8
+6,Garden Salad,Sides,4.5,1.4
+7,Mango Juice,Drinks,3.0,0.9
+8,Iced Tea,Drinks,2.5,0.4
