@@ -4,6 +4,8 @@ A sales and stock analysis for a fictional five-branch restaurant group, coverin
 
 **All data is made up.** It does not come from any real business or employer.
 
+![Power BI dashboard](dashboard.png)
+
 ## The question
 
 Which branches are doing well, which are slipping, and where is stock going missing?
@@ -35,7 +37,4 @@ For example, if a branch opens with 40, receives 100, closes with 30 and sells 1
 | `data/sales.csv` | 14,600 rows of daily sales |
 | `data/stock_counts.csv` | 2,120 weekly stock counts |
 | `queries.sql` | The SQL behind each finding |
-
-## Status
-
-SQL analysis: done. Power BI dashboard: in progress.
+| `dashboard.png` | Picture of the Power BI dashboard |

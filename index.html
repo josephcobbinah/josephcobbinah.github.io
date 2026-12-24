@@ -9,7 +9,7 @@
 :root{--ink:#1c2430;--soft:#566070;--line:#d9dee5;--blue:#1f3864;--red:#b3402e}
 *{box-sizing:border-box}
 body{margin:0;font:17px/1.6 "Segoe UI",Calibri,Arial,sans-serif;color:var(--ink);background:#fff}
-main{max-width:760px;margin:0 auto;padding:56px 20px}
+main{max-width:860px;margin:0 auto;padding:56px 20px}
 h1{font-size:36px;line-height:1.2;margin:0;color:var(--blue)}
 h2{font-size:23px;margin:48px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line);color:var(--blue)}
 h3{font-size:19px;margin:28px 0 6px}
@@ -17,9 +17,8 @@ p{margin:0 0 12px}.role{font-size:20px;color:var(--soft);margin:4px 0 18px}
 a{color:#1b57a6}a:focus-visible{outline:3px solid #1b57a6;outline-offset:2px}
 ul{padding-left:22px;margin:0 0 12px}.soft{color:var(--soft);font-size:15px}
 .links a{display:inline-block;margin-right:20px}
-figure{margin:20px 0}figcaption{font-weight:600;margin-bottom:10px}
-.bar{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;margin:7px 0;font-size:15px}
-.t{display:flex;align-items:center;gap:8px}.t i{height:20px;background:#9fb0c8;display:block}.top i{background:var(--red)}
+figure{margin:20px 0}figcaption{color:var(--soft);font-size:15px;margin-top:8px}
+img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
 </style>
 </head>
 <body><main>
@@ -30,22 +29,17 @@ figure{margin:20px 0}figcaption{font-weight:600;margin-bottom:10px}
 
 <h2>Projects</h2>
 <h3>Restaurant sales and stock report</h3>
-<p>Which branches are doing well, which are slipping, and where is stock going missing? I used SQL to answer this for a fictional restaurant group with five branches.</p>
+<p>Which branches are doing well, which are slipping, and where is stock going missing? I used SQL and Power BI to answer this for a fictional restaurant group with five branches.</p>
 <figure>
-<figcaption>Station Road accounts for 58% of the cost of missing stock</figcaption>
-<div class="bar top"><span>Station Road</span><span class="t"><i style="width:75%"></i>$4,709</span></div>
-<div class="bar"><span>Riverside</span><span class="t"><i style="width:18.5%"></i>$1,160</span></div>
-<div class="bar"><span>Market Square</span><span class="t"><i style="width:13.3%"></i>$836</span></div>
-<div class="bar"><span>Garden Park</span><span class="t"><i style="width:11.9%"></i>$747</span></div>
-<div class="bar"><span>Lakeview</span><span class="t"><i style="width:10.1%"></i>$636</span></div>
-<p class="soft">Cost of missing stock, 2025. All data is made up.</p>
+<a href="restaurant-sales-stock/dashboard.png"><img src="restaurant-sales-stock/dashboard.png" width="1874" height="1054" alt="Power BI dashboard: revenue $2,326,731, gross profit $1,591,882, cost of missing stock $8,088 and 4,013 units missing, with revenue and missing stock by branch and revenue by month"></a>
+<figcaption>Power BI dashboard. Select it to see it full size. All data is made up.</figcaption>
 </figure>
 <ul>
+<li>Station Road accounts for 58% of the cost of missing stock.</li>
 <li>Fish Tacos at Station Road stand out: missing units equal 7.1% of units sold.</li>
 <li>Market Square's average daily revenue fell 14.9% from the first quarter to the last.</li>
 </ul>
 <p><a href="https://github.com/josephcobbinah/josephcobbinah.github.io/tree/main/restaurant-sales-stock">See the data, SQL and findings</a></p>
-<p class="soft">Power BI dashboard in progress.</p>
 
 <h3>Apple global job postings</h3>
 <p>I used Python to extract skills from job descriptions, then built a set of Power BI dashboards and presented the findings.</p>
